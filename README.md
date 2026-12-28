@@ -115,7 +115,6 @@ This project helps you understand:
 
 * 🔒 Encrypted communication (SSL/TLS)
 * 👤 Client authentication
-* 📁 Secure file transfer
 * 📊 Activity logging
 * 🌐 Multi-client support
 * 🖥️ Cross-platform enhancements
