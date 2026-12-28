@@ -108,8 +108,7 @@ This project helps you understand:
 ## 📋 Requirements
 
 * Python 3.x
-* No third-party libraries required
-
+  
 ---
 
 ## 🚧 Future Improvements
